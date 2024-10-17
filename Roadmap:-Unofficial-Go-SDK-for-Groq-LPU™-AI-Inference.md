@@ -1,5 +1,3 @@
-# Roadmap: Unofficial Go SDK for Groq LPU™ AI Inference
-
 ## Project Vision
 
 To provide Go developers with a simple, efficient, and robust SDK for interacting with Groq's AI models. This project aims to make AI inference using Groq's LPU™ accessible and seamless within Go applications.
